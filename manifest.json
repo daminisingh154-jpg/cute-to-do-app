@@ -1,0 +1,8 @@
+{
+  "name": "Cute To-Do 💗",
+  "short_name": "ToDo",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffd6e0",
+  "theme_color": "#ffb6c1"
+}
